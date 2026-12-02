@@ -1,6 +1,8 @@
 ### Hi there! 👋
 
-<img src="https://c.tenor.com/QVO4cun51cAAAAAC/tenor.gif"  align="center" width="50%" alt="GIF" />
+<div align="center">
+  <img src="https://c.tenor.com/QVO4cun51cAAAAAC/tenor.gif" width="50%" alt="Banner GIF" />
+</div>
 
 I'm an aspiring **Go Developer** passionate about backend engineering, server architecture, and building fast, reliable web services.
 
