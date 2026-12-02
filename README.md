@@ -1,27 +1,27 @@
-### Привет! 👋
+### Hi there! 👋
 
-Я начинающий **Go-разработчик**. Увлекаюсь бэкенд-разработкой, проектированием серверной архитектуры и созданием быстрых и надежных веб-сервисов.
-
----
-
-### 🚀 Главный проект
-
-* **[Платформа онлайн-курсов](https://alledu.tech)** — образовательный веб-сервис (EdTech), над которым я сейчас активно работаю. 
-  * **Стек:** Go, PostgreSQL, Docker, Caddy.
-  * **Задачи:** проектирование REST API, работа с базами данных, настройка деплоя и инфраструктуры.
+I'm an aspiring **Go Developer** passionate about backend engineering, server architecture, and building fast, reliable web services.
 
 ---
 
-### 🛠 Основной стек и инструменты
+### 🚀 Featured Project
 
-* **Языки:** Go, C, SQL
-* **Базы данных:** PostgreSQL, SQLite
-* **Инфраструктура и DevOps:** Docker, Linux, Caddy, Git
+* **[Online Courses Platform](https://alledu.tech)** — an EdTech web platform I am currently building and maintaining.
+  * **Tech Stack:** Go, PostgreSQL, Docker, Caddy.
+  * **Focus:** REST API design, database architecture, deployment, and server infrastructure.
 
 ---
 
-### 📫 Контакты и ссылки
+### 🛠 Tech Stack & Tools
 
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ТВОЙ_ЮЗЕРНЕЙМ)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ТВОЙ_ЮЗЕРНЕЙМ/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ТВОЙ_ЮЗЕРНЕЙМ)
+* **Languages:** Go, C, SQL
+* **Databases:** PostgreSQL, SQLite
+* **Infrastructure & DevOps:** Docker, Linux, Caddy, Git
+
+---
+
+### 📫 Connect with me
+
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/YOUR_USERNAME)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YOUR_USERNAME/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
