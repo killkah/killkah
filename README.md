@@ -1,5 +1,7 @@
 ### Hi there! 👋
 
+<img src="https://c.tenor.com/QVO4cun51cAAAAAC/tenor.gif" align="right" width="220" alt="GIF" />
+
 I'm an aspiring **Go Developer** passionate about backend engineering, server architecture, and building fast, reliable web services.
 
 ---
